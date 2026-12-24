@@ -79,5 +79,22 @@
         "quote": "A landlord shall pay for all temporary housing accommodation costs regardless of whether those costs exceed rent paid by the tenant."
       }
     ]
+  },
+  {
+    "state": "AK",
+    "city": "Anchorage",
+    "page": "anchorage-ak",
+    "applies": "This is the Municipality of Anchorage's own rule, in force since October 21, 2025.",
+    "facts": [
+      {
+        "label": "If an inspector posts a notice to vacate",
+        "figure": "Two months' rent within 7 days",
+        "words": "Your landlord pays you this to move, beside the deposit and prepaid rent state law gives back. It isn't owed when a tenant's or someone else's crime made the home unfit, or a recent natural disaster the landlord acted on. If the landlord doesn't pay, the city may pay you first.",
+        "cite": "Anchorage Mun. Code 15.05.060, as changed by AO 2025-93(S)",
+        "url": "https://www.muni.org/Lists/AssemblyListDocuments/Attachments/1335504/AO%202025-093(S).pdf",
+        "quote": "Within 7 calendar days of receiving a notice to vacate, the owner shall pay to the tenant relocation assistance in the amount of two times the tenant’s monthly rent ... If the owner fails to complete payment of relocation assistance within the period required under this section, the municipality may advance the cost of the relocation assistance to the displaced tenants",
+        "ordered": true
+      }
+    ]
   }
 ]

@@ -70,54 +70,81 @@ The numbers do not all mean the same. In one state the repair is due by then, in
 - **Chicago**: a repair the landlord owes: 14 days; no water, heat, power or plumbing: 24 hours. [The city's rules](https://waterdamagerepair.now/renters/illinois#chicago-il)
 - **New York City**: after a city inspector writes a violation: 24 hours to 90 days; if the city orders you out: Shelter first, then a temporary home. [The city's rules](https://waterdamagerepair.now/renters/new-york#new-york-ny)
 - **Los Angeles**: if the city orders the home emptied: $11,000 to $27,400; if you must move out while pipes are replaced: The landlord pays. [The city's rules](https://waterdamagerepair.now/renters/california#los-angeles-ca)
+- **Anchorage**: if an inspector posts a notice to vacate: Two months' rent within 7 days. [The city's rules](https://waterdamagerepair.now/renters/alaska#anchorage-ak)
 
 ## Who inspects rented homes in a city
 
-When a landlord does nothing, a city inspector can order the repair. The office and its number for 63 large cities, each from the city's own page:
+When a landlord does nothing, a city inspector can order the repair. The office and its number for 97 cities, each from the city's own page:
 
 | City | Office | Phone |
 | --- | --- | --- |
 | Akron, OH | Akron Housing Compliance Division | 330-375-2366 (or 311) |
+| Albany, NY | Albany Buildings and Regulatory Compliance | 518-434-5995 |
 | Albuquerque, NM | Albuquerque Code Enforcement | 311 |
 | Alexandria, VA | Alexandria Code Administration, Maintenance Code Division | 703-746-4311 (or call 311) |
+| Anchorage, AK | Anchorage Code Enforcement | 907-343-4141 |
+| Atlanta, GA | Atlanta Code Enforcement Section | 404-546-3800 |
 | Aurora, CO | Aurora Code Enforcement | 303-739-7000 (Access Aurora) |
 | Austin, TX | Austin Development Services, Code Compliance | 512-974-2000 (or 311) |
 | Baltimore, MD | Baltimore Housing Code Enforcement | 311 |
+| Boise, ID | Boise Code Compliance | 208-972-8150 (option 4) |
 | Boston, MA | Boston Inspectional Services Department | 617-635-5300 |
+| Bridgeport, CT | Bridgeport Housing and Commercial Code Enforcement | 203-576-7072 |
+| Burlington, VT | Burlington Permitting and Inspections, Housing Division | 802-863-0442 |
+| Charleston, WV | Charleston Property Maintenance inspectors | 304-348-8000 (City Hall; ask for your ward’s inspector) |
 | Charlotte, NC | Charlotte Code Enforcement | 704-336-7600 (or 311) |
+| Chattanooga, TN | Chattanooga Code Enforcement, through 311 | 423-643-6311 (or 311) |
 | Chicago, IL | Chicago Department of Buildings | 311 |
 | Cincinnati, OH | Cincinnati Property Maintenance Division | 513-765-1212 (or 311) |
 | Cleveland, OH | Cleveland Department of Building and Housing | 216-664-2000 (or 311) |
 | Colorado Springs, CO | Colorado Springs Code Enforcement | 719-444-7891 |
+| Columbia, SC | Columbia Code Enforcement | 803-545-3430 |
 | Columbus, OH | Columbus Code Enforcement, through 311 | 614-645-3111 (or 311) |
 | Corpus Christi, TX | Corpus Christi Code Compliance | 361-826-3046 (or 311) |
 | Dallas, TX | Dallas Code Compliance | 311 |
+| Davenport, IA | Davenport Development and Neighborhood Services | 563-326-6198 |
+| Dayton, OH | Dayton Housing Inspection | 937-333-3977 |
 | Denver, CO | Denver Department of Public Health and Environment, Residential Health | 720-913-1311 (or 311) |
 | Detroit, MI | Detroit Buildings, Safety Engineering and Environmental Department | 313-224-2733 |
 | Durham, NC | Durham Code Enforcement | 919-560-1200 (Durham One Call) |
+| El Paso, TX | El Paso building inspectors, through 311 | 311 |
+| Fargo, ND | Fargo rental housing inspectors | 701-476-6708 |
 | Fort Worth, TX | Fort Worth Code Compliance, Building Standards | 817-392-1234 |
 | Fresno, CA | Fresno Code Enforcement | 559-621-2489 |
+| Grand Rapids, MI | Grand Rapids Code Compliance | 616-456-3053 |
 | Greensboro, NC | Greensboro Code Compliance, Minimum Housing Code | 336-373-2111 |
+| Honolulu, HI | Honolulu Department of Planning and Permitting, housing code | 808-768-8116 |
 | Houston, TX | Houston Health Department, Apartment Compliance Program | 713-837-0311 (or 311) |
+| Huntington, WV | Huntington housing inspectors | 304-696-5540 (ext. 2003 for apartments, 2201 for a house) |
+| Huntsville, AL | Huntsville Community Development, code enforcement | 256-427-5400 |
 | Indianapolis, IN | Marion County Public Health Department, Housing and Neighborhood Health | 317-221-2150 |
 | Irvine, CA | Irvine Code Enforcement | 949-724-6326 |
+| Jackson, MS | Jackson Community Improvement, through 311 | 601-960-1111 (or 311) |
 | Jacksonville, FL | Jacksonville Municipal Code Compliance | 904-630-2489 (MyJax) |
 | Kansas City, MO | Kansas City Health Department, Healthy Homes | 816-513-6464 (or 311) |
+| Laramie, WY | Laramie Rental Housing Program | 307-721-5336 |
 | Las Vegas, NV | Las Vegas Code Enforcement | 702-229-6615 (press 3) |
+| Lexington, KY | Lexington Code Enforcement | 859-425-2255 (or 311) |
 | Lincoln, NE | City of Lincoln Building and Safety, housing inspectors | 402-441-7521 |
 | Little Rock, AR | Little Rock Code Enforcement | 311 |
 | Long Beach, CA | Long Beach Code Enforcement Bureau | 562-570-2633 |
 | Los Angeles, CA | Los Angeles Housing Department, Code Enforcement | 866-557-7368 |
 | Madison, WI | Madison Building Inspection | 608-266-4551 |
+| Manchester, NH | Manchester Planning and Community Development | 603-624-6450 |
 | Memphis, TN | Memphis Housing Code Enforcement | 901-636-7464 |
 | Milwaukee, WI | Milwaukee Department of Neighborhood Services | 414-286-2268 |
 | Minneapolis, MN | Minneapolis housing inspectors, through 311 | 612-673-3000 (or 311) |
+| Missoula, MT | Missoula Code Compliance | 406-552-6630 |
+| Morgantown, WV | Morgantown Code Enforcement | 304-284-7401 |
 | Nashville, TN | Metro Nashville Codes Department, Property Standards | 615-862-6590 |
 | New Orleans, LA | New Orleans Code Enforcement, Healthy Homes | 504-658-5050 (or 311) |
 | New York City, NY | New York City Housing Preservation and Development | 311 |
+| Newark, NJ | Newark Code Enforcement | 973-733-3813 |
 | Oakland, CA | Oakland Code Enforcement Services | 510-238-3381 |
 | Philadelphia, PA | Philadelphia Department of Licenses and Inspections | 311 (215-686-8686 outside the city) |
+| Phoenix, AZ | Phoenix Neighborhood Services | 602-534-4444 |
 | Pittsburgh, PA | Allegheny County Housing and Community Environment | 412-350-4046 |
+| Portland, ME | Portland Housing Safety Office | 207-756-8131 |
 | Portland, OR | Portland Permitting & Development, Property Compliance | 503-823-2633 |
 | Providence, RI | Providence Department of Inspections and Standards, Code Enforcement | 401-680-5201 (or 311) |
 | Raleigh, NC | Raleigh Code Enforcement Division | 919-996-2444 |
@@ -130,15 +157,23 @@ When a landlord does nothing, a city inspector can order the repair. The office 
 | San Francisco, CA | San Francisco Department of Building Inspection, Housing Inspection Services | 628-652-3700 (leave your address) |
 | San Jose, CA | San José Code Enforcement, Multiple Housing Inspection Program | 408-535-7770 |
 | Seattle, WA | Seattle Department of Construction and Inspections | 206-615-0808 |
+| Sioux Falls, SD | Sioux Falls Property Maintenance | 605-978-6900 |
+| South Bend, IN | South Bend Neighborhood Health and Housing | 574-235-9586 (or 311) |
+| Spokane, WA | Spokane Code Enforcement, through 311 | 311 (or 509-755-2489) |
 | St. Louis, MO | St. Louis Building Division, interior home inspections | 314-622-4800 (City Hall; ask for the inspectors) |
 | St. Paul, MN | St. Paul Department of Safety and Inspections | 651-266-8989 |
+| St. Petersburg, FL | St. Petersburg Codes Compliance Assistance | 727-893-7373 |
 | Stockton, CA | Stockton Neighborhood Services, Code Enforcement | 209-937-8813 |
+| Syracuse, NY | Syracuse Code Enforcement | 315-448-8695 |
+| Tacoma, WA | Tacoma Landlord-Tenant Program | 253-591-5000 (or 311) |
 | Tallahassee, FL | Tallahassee Code Enforcement | 850-891-7007 |
 | Tampa, FL | Tampa Neighborhood Enhancement | 813-274-5545 |
 | Tempe, AZ | Tempe Development Services, inspections | 480-350-4311 |
 | Tucson, AZ | Tucson Code Enforcement | 520-791-5843 |
 | Tulsa, OK | Tulsa Code Enforcement, Multi-Family team | 311 |
 | Virginia Beach, VA | Virginia Beach Code Enforcement | 757-385-3111 |
+| Wichita, KS | Wichita and Sedgwick County Neighborhood Inspections | 316-660-9220 |
+| Wilmington, DE | Wilmington Licenses and Inspections, through 311 | 302-576-2620 (or 311) |
 | Worcester, MA | Worcester Inspectional Services, Housing and Health Inspections | 508-799-1198 |
 
 ## When water ruined a renter's things
