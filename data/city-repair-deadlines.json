@@ -1,0 +1,49 @@
+[
+  {
+    "state": "IL",
+    "city": "Chicago",
+    "page": "chicago-il",
+    "applies": "Chicago's own rental law covers most homes, but not one in a building of six or fewer units where the owner lives.",
+    "facts": [
+      {
+        "label": "A repair the landlord owes",
+        "figure": "14 days",
+        "words": "Ask in writing for the repair within 14 days. If it isn't done, you may hold back a fair part of the rent from day 15, or have it repaired and take up to $500 or half a month's rent off, never more than one month's rent. Give your landlord the receipts.",
+        "cite": "Chicago Mun. Code Ch. 5-12-110, city summary",
+        "url": "https://www.chicago.gov/content/dam/city/depts/doh/RLTO/RLTO%20Summary_2023_EN_FINAL.pdf",
+        "quote": "Request in writing that the landlord make repairs within 14 days and if the landlord fails to do so the tenant may have the repairs made and deduct up to $500 or 1/2 of the month’s rent without exceeding one month’s rent. Repairs must be done in compliance with the Code and receipts must be provided to the landlord"
+      },
+      {
+        "label": "No water, heat, power or plumbing",
+        "figure": "24 hours",
+        "words": "Give written notice, then do one of these: have the service restored and take the cost off the rent, stay somewhere else and owe no rent for those days, or ask for the fix within 24 hours and hold back a fair part of the rent if it isn't made.",
+        "cite": "Chicago Mun. Code Ch. 5-12-110, city summary",
+        "url": "https://www.chicago.gov/content/dam/city/depts/doh/RLTO/RLTO%20Summary_2023_EN_FINAL.pdf",
+        "quote": "Get substitute housing and be excused from paying rent for the period that the tenant cannot stay in the rental unit, OR ... Request that the landlord correct the failure within 24 hours and if the landlord fails to do so, withhold from the monthly rent an amount that reasonably reflects the reduced value of its premises."
+      }
+    ]
+  },
+  {
+    "state": "NY",
+    "city": "New York City",
+    "page": "new-york-ny",
+    "applies": null,
+    "facts": [
+      {
+        "label": "After a city inspector writes a violation",
+        "figure": "24 hours to 90 days",
+        "words": "If your landlord doesn't act, call 311 and ask for an inspection. The inspector decides how serious the leak is: your landlord then has 24 hours for most immediately hazardous problems, 30 days for a hazardous one and 90 days for the rest. Serious mold has its own limit of 21 days.",
+        "cite": "NYC Housing Preservation and Development",
+        "url": "https://www.nyc.gov/site/hpd/services-and-information/report-a-maintenance-issue.page",
+        "quote": "CLASS A (non-hazardous) - 90 days CLASS B (hazardous) - 30 days ... CLASS C window guards, Mold, Mice/Cockroaches, and Rats - 21 days ... CLASS C (all other types) - 24 hours"
+      },
+      {
+        "label": "If the landlord still does nothing",
+        "words": "While the violation stays open you can take your landlord to Housing Court. For some immediately hazardous problems the city makes the repair itself and bills the owner.",
+        "cite": "NYC Housing Preservation and Development",
+        "url": "https://www.nyc.gov/site/hpd/services-and-information/report-a-maintenance-issue.page",
+        "quote": "If the violation remains open, you may initiate legal action against the landlord in Housing Court ... If the owner does not correct the condition, HPD's Emergency Repair Program may repair certain conditions and bill the owner."
+      }
+    ]
+  }
+]
