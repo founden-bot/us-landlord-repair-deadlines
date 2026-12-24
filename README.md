@@ -68,21 +68,169 @@ The numbers do not all mean the same. In one state the repair is due by then, in
 ## Cities with a time of their own
 
 - **Chicago**: a repair the landlord owes: 14 days; no water, heat, power or plumbing: 24 hours. [The city's rules](https://waterdamagerepair.now/renters/illinois#chicago-il)
-- **New York City**: after a city inspector writes a violation: 24 hours to 90 days. [The city's rules](https://waterdamagerepair.now/renters/new-york#new-york-ny)
+- **New York City**: after a city inspector writes a violation: 24 hours to 90 days; if the city orders you out: Shelter first, then a temporary home. [The city's rules](https://waterdamagerepair.now/renters/new-york#new-york-ny)
+- **Los Angeles**: if the city orders the home emptied: $11,000 to $27,400; if you must move out while pipes are replaced: The landlord pays. [The city's rules](https://waterdamagerepair.now/renters/california#los-angeles-ca)
+
+## Who inspects rented homes in a city
+
+When a landlord does nothing, a city inspector can order the repair. The office and its number for 63 large cities, each from the city's own page:
+
+| City | Office | Phone |
+| --- | --- | --- |
+| Akron, OH | Akron Housing Compliance Division | 330-375-2366 (or 311) |
+| Albuquerque, NM | Albuquerque Code Enforcement | 311 |
+| Alexandria, VA | Alexandria Code Administration, Maintenance Code Division | 703-746-4311 (or call 311) |
+| Aurora, CO | Aurora Code Enforcement | 303-739-7000 (Access Aurora) |
+| Austin, TX | Austin Development Services, Code Compliance | 512-974-2000 (or 311) |
+| Baltimore, MD | Baltimore Housing Code Enforcement | 311 |
+| Boston, MA | Boston Inspectional Services Department | 617-635-5300 |
+| Charlotte, NC | Charlotte Code Enforcement | 704-336-7600 (or 311) |
+| Chicago, IL | Chicago Department of Buildings | 311 |
+| Cincinnati, OH | Cincinnati Property Maintenance Division | 513-765-1212 (or 311) |
+| Cleveland, OH | Cleveland Department of Building and Housing | 216-664-2000 (or 311) |
+| Colorado Springs, CO | Colorado Springs Code Enforcement | 719-444-7891 |
+| Columbus, OH | Columbus Code Enforcement, through 311 | 614-645-3111 (or 311) |
+| Corpus Christi, TX | Corpus Christi Code Compliance | 361-826-3046 (or 311) |
+| Dallas, TX | Dallas Code Compliance | 311 |
+| Denver, CO | Denver Department of Public Health and Environment, Residential Health | 720-913-1311 (or 311) |
+| Detroit, MI | Detroit Buildings, Safety Engineering and Environmental Department | 313-224-2733 |
+| Durham, NC | Durham Code Enforcement | 919-560-1200 (Durham One Call) |
+| Fort Worth, TX | Fort Worth Code Compliance, Building Standards | 817-392-1234 |
+| Fresno, CA | Fresno Code Enforcement | 559-621-2489 |
+| Greensboro, NC | Greensboro Code Compliance, Minimum Housing Code | 336-373-2111 |
+| Houston, TX | Houston Health Department, Apartment Compliance Program | 713-837-0311 (or 311) |
+| Indianapolis, IN | Marion County Public Health Department, Housing and Neighborhood Health | 317-221-2150 |
+| Irvine, CA | Irvine Code Enforcement | 949-724-6326 |
+| Jacksonville, FL | Jacksonville Municipal Code Compliance | 904-630-2489 (MyJax) |
+| Kansas City, MO | Kansas City Health Department, Healthy Homes | 816-513-6464 (or 311) |
+| Las Vegas, NV | Las Vegas Code Enforcement | 702-229-6615 (press 3) |
+| Lincoln, NE | City of Lincoln Building and Safety, housing inspectors | 402-441-7521 |
+| Little Rock, AR | Little Rock Code Enforcement | 311 |
+| Long Beach, CA | Long Beach Code Enforcement Bureau | 562-570-2633 |
+| Los Angeles, CA | Los Angeles Housing Department, Code Enforcement | 866-557-7368 |
+| Madison, WI | Madison Building Inspection | 608-266-4551 |
+| Memphis, TN | Memphis Housing Code Enforcement | 901-636-7464 |
+| Milwaukee, WI | Milwaukee Department of Neighborhood Services | 414-286-2268 |
+| Minneapolis, MN | Minneapolis housing inspectors, through 311 | 612-673-3000 (or 311) |
+| Nashville, TN | Metro Nashville Codes Department, Property Standards | 615-862-6590 |
+| New Orleans, LA | New Orleans Code Enforcement, Healthy Homes | 504-658-5050 (or 311) |
+| New York City, NY | New York City Housing Preservation and Development | 311 |
+| Oakland, CA | Oakland Code Enforcement Services | 510-238-3381 |
+| Philadelphia, PA | Philadelphia Department of Licenses and Inspections | 311 (215-686-8686 outside the city) |
+| Pittsburgh, PA | Allegheny County Housing and Community Environment | 412-350-4046 |
+| Portland, OR | Portland Permitting & Development, Property Compliance | 503-823-2633 |
+| Providence, RI | Providence Department of Inspections and Standards, Code Enforcement | 401-680-5201 (or 311) |
+| Raleigh, NC | Raleigh Code Enforcement Division | 919-996-2444 |
+| Reno, NV | Reno Code Enforcement | 775-334-4636 (Reno Direct) |
+| Rochester, NY | Rochester Bureau of Buildings and Compliance | 585-428-6520 (or 311) |
+| Sacramento, CA | Sacramento Code Compliance | 311 |
+| Salt Lake City, UT | Salt Lake County Health Department, housing inspectors | 385-468-3835 (weekdays 8 to 5) |
+| San Antonio, TX | San Antonio Development Services, Code Enforcement | 210-207-6000 (or 311) |
+| San Diego, CA | San Diego Development Services, Building and Land Use Enforcement | 619-236-5500 |
+| San Francisco, CA | San Francisco Department of Building Inspection, Housing Inspection Services | 628-652-3700 (leave your address) |
+| San Jose, CA | San José Code Enforcement, Multiple Housing Inspection Program | 408-535-7770 |
+| Seattle, WA | Seattle Department of Construction and Inspections | 206-615-0808 |
+| St. Louis, MO | St. Louis Building Division, interior home inspections | 314-622-4800 (City Hall; ask for the inspectors) |
+| St. Paul, MN | St. Paul Department of Safety and Inspections | 651-266-8989 |
+| Stockton, CA | Stockton Neighborhood Services, Code Enforcement | 209-937-8813 |
+| Tallahassee, FL | Tallahassee Code Enforcement | 850-891-7007 |
+| Tampa, FL | Tampa Neighborhood Enhancement | 813-274-5545 |
+| Tempe, AZ | Tempe Development Services, inspections | 480-350-4311 |
+| Tucson, AZ | Tucson Code Enforcement | 520-791-5843 |
+| Tulsa, OK | Tulsa Code Enforcement, Multi-Family team | 311 |
+| Virginia Beach, VA | Virginia Beach Code Enforcement | 757-385-3111 |
+| Worcester, MA | Worcester Inspectional Services, Housing and Health Inspections | 508-799-1198 |
+
+## When water ruined a renter's things
+
+In 38 of 51 states we found a law, or a ruling of the state's courts, that lets a renter recover money when the landlord doesn't keep up the home, and in 43 a law that limits what a lease can take away. An empty cell means we found none, not that the landlord owes nothing. A message that asks for the money: [waterdamagerepair.now/renters/ruined-belongings](https://waterdamagerepair.now/renters/ruined-belongings)
+
+| State | Money for a repair left undone | From | Limits on the lease | Small claims limit |
+| --- | --- | --- | --- | --- |
+| Alabama | You can claim | Ala. Code 35-9A-401(b) | Ala. Code 35-9A-163(a)(4), (b) | $6,000 |
+| Alaska | You can claim | AS 34.03.160(b) | AS 34.03.040(a) | $10,000 |
+| Arizona | You can claim | A.R.S. 33-1361(B) | A.R.S. 33-1315(A) | $5,000 |
+| Arkansas | Only if they agreed to repair | Ark. Code § 18-16-110 | Ark. Code 18-17-502(g) | $5,000 |
+| California | In some cases | Cal. Civ. Code 1942.4(b)(1) | Cal. Civ. Code 1953(a)(5) | $12,500 |
+| Colorado | You can claim | C.R.S. 38-12-507(1)(d) | C.R.S. 38-12-503(5) | $7,500 |
+| Connecticut | You can claim | Conn. Gen. Stat. 47a-14h(e) | Conn. Gen. Stat. 47a-4(a)(1), (3) | $5,000 |
+| Delaware | You can claim | 25 Del. C. 5117(a) | 25 Del. C. 5301(a)(1), (3) | $25,000 |
+| District of Columbia |  |  |  | $10,000 |
+| Florida | You can claim | Fla. Stat. 83.55 | Fla. Stat. 83.47(1)(a)-(b) | $8,000 |
+| Georgia | You can claim | O.C.G.A. 44-7-14 | O.C.G.A. 44-7-2(b) | $15,000 |
+| Hawaii | You can claim | HRS 521-63(b) | HRS 521-33 | $5,000 |
+| Idaho | You can claim | Idaho Code 6-320(a)(1)-(2) |  | $15,000 |
+| Illinois | In some cases | Wanland v. Beavers, 130 Ill. App. 3d 731 (1985) | 765 ILCS 705/1(a) | $10,000 |
+| Indiana | You can claim | Indiana Code 32-31-8-6(b), (d)(1)(A) | Indiana Code 32-31-8-4 | $10,000 |
+| Iowa | You can claim | Iowa Code 562A.21(2) | Iowa Code 562A.11(1)(d), (3) | $6,500 |
+| Kansas | You can claim | K.S.A. 58-2559(b) | K.S.A. 58-2547(a)(1) | $10,000 |
+| Kentucky | You can claim | KRS 383.625(2) | KRS 383.570(1)(a), (d) | $2,500 |
+| Louisiana | You can claim | La. Civil Code art. 2715 | La. R.S. 9:3221 | $5,000 |
+| Maine | Not under the repair law | 14 M.R.S. § 6021(4) | 14 M.R.S. § 6021(5) | $10,000 |
+| Maryland | You can claim | Md. Code, Real Property § 8-212(g), (i) | Md. Code, Real Property § 8-105 | $5,000 |
+| Massachusetts | You can claim | G.L. c. 186 § 14; Darmetko v. Boston Housing Authority, 378 Mass. 758 (1979) | G.L. c. 186 s. 15 | $7,000 |
+| Michigan |  |  | MCL 554.633(1)(e) | $7,000 |
+| Minnesota | Not under the repair law | Rush v. Westwood Village Partnership, 887 N.W.2d 701 (Minn. App. 2016) | Minn. Stat. § 504B.161(1)(b) | $20,000 |
+| Mississippi |  |  | Miss. Code § 89-8-5 | $3,500 |
+| Missouri | You can claim | Grady v. Randall, 755 S.W.2d 655 (Mo. App. 1988) |  | $5,000 |
+| Montana | You can claim | MCA 70-24-406(2) | MCA 70-24-202(1), (3) | $7,000 |
+| Nebraska | You can claim | Neb. Rev. Stat. § 76-1425(2) | Neb. Rev. Stat. § 76-1415(1)(a), (2) | $7,500 |
+| Nevada | You can claim | NRS 118A.355 | NRS 118A.220(1)(a) | $10,000 |
+| New Hampshire |  |  |  | $10,000 |
+| New Jersey | You can claim | Bransley v. Goodman, 40 N.J. Super. 472 (App. Div. 1956) | Cardona v. Eden Realty Co., 118 N.J. Super. 381 (App. Div. 1972) | $5,000 |
+| New Mexico | You can claim | NMSA 1978 47-8-27.1(A), (C) | NMSA 1978 47-8-16 | $10,000 |
+| New York | You can claim | New York Real Property Law 235-b(1), (3) | New York Real Property Law 235-b(2) | $3,000 to $10,000 |
+| North Carolina | You can claim | North Carolina Department of Justice, Renting a Home | N.C. Gen. Stat. § 42-42(b) | $10,000 |
+| North Dakota | You can claim | N.D. Cent. Code § 47-16-13.5 (duties in § 47-16-13.1) |  | $15,000 |
+| Ohio | You can claim | ORC 5321.12 | ORC 5321.13(A) | $6,000 |
+| Oklahoma | In some cases | Oklahoma Bar Association, What are Your Rights and Duties as a Tenant | 41 O.S. 113(A)(1), as quoted by the Oklahoma Real Estate Commission | $10,000 |
+| Oregon | You can claim | ORS 90.360 | ORS 90.245(1)(a) | $10,000 |
+| Pennsylvania | You can claim | Adler v. Sklaroff, 154 Pa. Super. 444 (1943) |  | $12,000 |
+| Rhode Island | You can claim | R.I. Gen. Laws 34-18-28(a), (b) | R.I. Gen. Laws 34-18-17(a)(1) | $5,000 |
+| South Carolina | You can claim | S.C. Code 27-40-610(b) | S.C. Code 27-40-330(a), (b) | $7,500 |
+| South Dakota |  |  | SDCL 43-32-8 | $12,000 |
+| Tennessee | You can claim | TCA 66-28-501(a) | TCA 66-28-203(a)(2), (b) | $25,000 |
+| Texas | You can claim | Texas Property Code 92.056(b), 92.0563(a)(4) | Texas Property Code 92.006(c) | $20,000 |
+| Utah | You can claim | Utah Code 57-22-6(5)(c) |  | $20,000 |
+| Vermont | You can claim | 9 V.S.A. 4458(a) | 9 V.S.A. 4457(b) | $10,000 |
+| Virginia | You can claim | Va. Code 55.1-1234 | Va. Code 55.1-1208(A)(1) | $5,000 |
+| Washington |  |  | RCW 59.18.230(1)(a) | $10,000 |
+| West Virginia |  |  | Teller v. McCoy, 162 W. Va. 367 (1978) | $10,000 |
+| Wisconsin |  |  | Wis. Stat. 704.44(6) | $5,000 |
+| Wyoming | You can claim | Wyo. Stat. 1-21-1206(c) |  | $6,000 |
+
+## When an inspector orders the renter out
+
+In 7 states we found a law that gives the renter money or another home then, from the landlord or the city. We do not say other states have none.
+
+| State | What the renter gets | Law |
+| --- | --- | --- |
+| [California](https://waterdamagerepair.now/renters/california) | Two months' rent | Cal. Health & Safety Code §§ 17975 to 17975.4 |
+| [Connecticut](https://waterdamagerepair.now/renters/connecticut) | Moving costs, and up to $4,000 for rent | Conn. Gen. Stat. §§ 8-268(a), 8-270(a) |
+| [District of Columbia](https://waterdamagerepair.now/renters/district-of-columbia) | A hotel and moving costs, if you qualify | D.C. Code § 42-3531.07(6A), § 42-3531.11 |
+| [Massachusetts](https://waterdamagerepair.now/renters/massachusetts) | Another home meanwhile | 105 CMR 410.900(E) |
+| [New Jersey](https://waterdamagerepair.now/renters/new-jersey) | A place to stay, moving costs, and up to $4,000 for rent | N.J.A.C. 5:11-2.1, 5:11-3.3, 5:11-3.5 |
+| [Rhode Island](https://waterdamagerepair.now/renters/rhode-island) | Your moving costs | R.I. Gen. Laws § 45-24.2-12 |
+| [Washington](https://waterdamagerepair.now/renters/washington) | $2,000 or three months' rent, whichever is more | RCW 59.18.085(3) |
 
 ## Files
 
 - `data/landlord-repair-deadlines-by-state.csv`: one row per state.
 - `data/landlord-repair-deadlines-by-state.json`: the same rows.
-- `data/city-repair-deadlines.json`: the cities above, with their own words.
+- `data/city-repair-deadlines.json`: the cities with a time of their own, with their own words.
+- `data/city-housing-inspectors.csv` and `.json`: the offices above, with the city's own words, the address read and, where the city says so, how soon an inspector comes (`visit`), how long the landlord gets (`time`) and the only rentals it covers (`covers`).
 
 | Column | What it holds |
 | --- | --- |
 | `repair_time`, `repair_unit`, `repair_kind`, `repair_counted_from` | The time for an ordinary leak, what it means (must, start, presumed, then, reasonable) and what starts the clock. Empty where the law sets no number |
 | `urgent_time`, `urgent_unit`, `urgent_what` | The shorter time and what it covers |
-| `duty`, `repair`, `urgent`, `notice`, `deduct`, `withhold`, `lodging`, `unlivable`, `retaliation` | What the law says, in one plain sentence to the renter. Each has its citation in `*_law`, its address in `*_law_url` and the law's words in `*_law_words`. Empty where we found no law we could stand behind |
+| `duty`, `repair`, `urgent`, `notice`, `deduct`, `withhold`, `lodging`, `ordered`, `unlivable`, `retaliation` | What the law says, in one plain sentence to the renter. Each has its citation in `*_law`, its address in `*_law_url` and the law's words in `*_law_words`. Empty where we found no law we could stand behind |
 | `written_notice`, `deduct_limit` | Whether the notice must be in writing, and the limit on a repair taken off the rent |
+| `ordered_out_gets` | What a renter gets when an inspector orders everyone out; `ordered` says when |
+| `damages_answer`, `damages`, `damages_basis`, `lease_waiver` | Whether and when a renter can recover money for a repair left undone, whether that rests on a statute, a court ruling or a guide, and what a lease can't take away |
+| `small_claims_limit`, `small_claims_lowest`, `small_claims_court` | The most a person can ask for in small claims court over damaged belongings, in dollars, and the lowest limit where it differs by court |
 | `help`, `help_phone`, `help_url` | Who helps renters in the state |
+| `legal_help` | The free legal help line, where its own page confirmed one |
 | `read_on`, `page` | The day the law was read, and the state's page |
 
 Some laws were read from an archived or older copy, which the address shows. Check the law itself before you act on it: this is not legal advice.

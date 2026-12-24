@@ -43,6 +43,40 @@
         "cite": "NYC Housing Preservation and Development",
         "url": "https://www.nyc.gov/site/hpd/services-and-information/report-a-maintenance-issue.page",
         "quote": "If the violation remains open, you may initiate legal action against the landlord in Housing Court ... If the owner does not correct the condition, HPD's Emergency Repair Program may repair certain conditions and bill the owner."
+      },
+      {
+        "label": "If the city orders you out",
+        "figure": "Shelter first, then a temporary home",
+        "words": "The Red Cross may give you shelter for up to two nights: call 1-877-733-2767 and press 1. In those days, call the city's Emergency Housing Services at (212) 863-7660 and ask whether you qualify for a temporary home.",
+        "cite": "NYC Housing Preservation and Development",
+        "url": "https://www.nyc.gov/assets/hpd/downloads/pdfs/services/hpd-vacate-order-faqs.pdf",
+        "quote": "The Red Cross may provide emergency shelter for up to two nights for eligible households. During the period in emergency shelter, you can apply for temporary emergency housing. Contact HPD Emergency Housing Services (EHS) at (212) 863-7660",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "city": "Los Angeles",
+    "page": "los-angeles-ca",
+    "applies": "These are the City of Los Angeles's own rules. Other cities in the county have theirs.",
+    "facts": [
+      {
+        "label": "If the city orders the home emptied",
+        "figure": "$11,000 to $27,400",
+        "words": "A landlord who ends your tenancy because of an order to vacate owes your household this much to move. It depends on your age, income and children, a disability, and how long you lived there. One person renting out a single house may owe a month's rent instead. The sums rise every July 1.",
+        "cite": "Los Angeles Housing Department, Relocation Assistance (LAMC 151.09.A.11, 165.03.J)",
+        "url": "https://housing.lacity.gov/wp-content/uploads/2026/07/A-Relocation-Assistance-English.pdf",
+        "quote": "All tenant not-at-fault evictions require payment of relocation assistance ... The landlord evicts to comply with a governmental agency’s Order to Vacate ... Eligible Household $11,000 $14,400 ... Qualified Household $23,150 $27,400 ... Increases every July 1st",
+        "ordered": true
+      },
+      {
+        "label": "If you must move out while pipes are replaced",
+        "figure": "The landlord pays",
+        "words": "In a rent-stabilized home, your landlord pays for the hotel or other place you stay during major work, such as new plumbing, and you keep paying your rent. They must give you 60 days' notice of that work.",
+        "cite": "Los Angeles Tenant Habitability Program, 716.05 and 714",
+        "url": "https://housing.lacity.gov/wp-content/uploads/2022/01/RAC-710-Tenant-Habitability-Program.pdf",
+        "quote": "A landlord shall pay for all temporary housing accommodation costs regardless of whether those costs exceed rent paid by the tenant."
       }
     ]
   }
