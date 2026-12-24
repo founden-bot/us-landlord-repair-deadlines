@@ -8,18 +8,140 @@
       {
         "label": "A repair the landlord owes",
         "figure": "14 days",
-        "words": "Ask in writing for the repair within 14 days. If it isn't done, you may hold back a fair part of the rent from day 15, or have it repaired and take up to $500 or half a month's rent off, never more than one month's rent. Give your landlord the receipts.",
+        "words": "Ask in writing for the repair within 14 days. If it isn't done, you may hold back a fair part of the rent, or have it repaired and take up to $500 or half a month's rent off, never more than one month's rent. Give your landlord the receipts.",
         "cite": "Chicago Mun. Code Ch. 5-12-110, city summary",
         "url": "https://www.chicago.gov/content/dam/city/depts/doh/RLTO/RLTO%20Summary_2023_EN_FINAL.pdf",
         "quote": "Request in writing that the landlord make repairs within 14 days and if the landlord fails to do so the tenant may have the repairs made and deduct up to $500 or 1/2 of the month’s rent without exceeding one month’s rent. Repairs must be done in compliance with the Code and receipts must be provided to the landlord"
       },
       {
+        "label": "No water, heat, power or plumbing, or a danger to your health",
+        "figure": "24 hours",
+        "words": "Give written notice, then choose. Stay somewhere else, owe no rent for those days and get the cost back, up to your monthly rent. Or have the service restored and take the cost off the rent. Or, after 24 hours without it, hold back a fair part.",
+        "cite": "Chicago Mun. Code § 5-12-110(f)",
+        "url": "https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2639147",
+        "quote": "Procure substitute housing, in which case the tenant is excused from paying rent for the period of the landlord's noncompliance. The tenant may recover the cost of the reasonable value of the substitute housing up to an amount equal to the monthly rent for the each month or portion thereof of noncompliance as prorated"
+      }
+    ]
+  },
+  {
+    "state": "IL",
+    "city": "suburban Cook County",
+    "page": "suburban-cook-county-il",
+    "applies": "Cook County's own rental law covers the suburbs, unless your town has a rental law of its own. It leaves out a building of six or fewer homes where the owner lives, and some homes whose owner rents out only that one.",
+    "towns": [
+      "Alsip",
+      "Arlington Heights",
+      "Barrington",
+      "Bellwood",
+      "Berwyn",
+      "Blue Island",
+      "Bridgeview",
+      "Brookfield",
+      "Burbank",
+      "Calumet City",
+      "Chicago Heights",
+      "Chicago Ridge",
+      "Cicero",
+      "Country Club Hills",
+      "Crestwood",
+      "Des Plaines",
+      "Dolton",
+      "Elk Grove Village",
+      "Elmwood Park",
+      "Evergreen Park",
+      "Forest Park",
+      "Franklin Park",
+      "Glenview",
+      "Hanover Park",
+      "Harvey",
+      "Hazel Crest",
+      "Hickory Hills",
+      "Hoffman Estates",
+      "Homewood",
+      "Justice",
+      "La Grange",
+      "La Grange Park",
+      "Lansing",
+      "Lemont",
+      "Lincolnwood",
+      "Lyons",
+      "Markham",
+      "Matteson",
+      "Maywood",
+      "Melrose Park",
+      "Midlothian",
+      "Morton Grove",
+      "Niles",
+      "Norridge",
+      "Northbrook",
+      "Northlake",
+      "Oak Forest",
+      "Oak Lawn",
+      "Orland Park",
+      "Palatine",
+      "Palos Heights",
+      "Palos Hills",
+      "Park Forest",
+      "Park Ridge",
+      "Prospect Heights",
+      "Richton Park",
+      "River Forest",
+      "River Grove",
+      "Riverdale",
+      "Rolling Meadows",
+      "Schaumburg",
+      "Schiller Park",
+      "Skokie",
+      "South Holland",
+      "Streamwood",
+      "Summit",
+      "Tinley Park",
+      "Westchester",
+      "Western Springs",
+      "Wheeling",
+      "Wilmette",
+      "Winnetka",
+      "Worth"
+    ],
+    "facts": [
+      {
         "label": "No water, heat, power or plumbing",
         "figure": "24 hours",
-        "words": "Give written notice, then do one of these: have the service restored and take the cost off the rent, stay somewhere else and owe no rent for those days, or ask for the fix within 24 hours and hold back a fair part of the rent if it isn't made.",
-        "cite": "Chicago Mun. Code Ch. 5-12-110, city summary",
-        "url": "https://www.chicago.gov/content/dam/city/depts/doh/RLTO/RLTO%20Summary_2023_EN_FINAL.pdf",
-        "quote": "Get substitute housing and be excused from paying rent for the period that the tenant cannot stay in the rental unit, OR ... Request that the landlord correct the failure within 24 hours and if the landlord fails to do so, withhold from the monthly rent an amount that reasonably reflects the reduced value of its premises."
+        "words": "Give written notice. If it isn't back within 24 hours, you may stay somewhere else, owe no rent for those days and get the cost back, up to the amount of your monthly rent. Or stay, and hold back a fair part of the rent.",
+        "cite": "Cook County Code § 42-806(D)(1)",
+        "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2021-09/final_version_of_20-3562_landlord_tenant_ordinance%20(2).pdf",
+        "quote": "If the landlord fails to correct the condition within 24 hours after being notified by the tenant, the tenant may ... Procure substitute housing, in which case the tenant is excused from paying rent for the period of noncompliance. The tenant may recover the cost of reasonable value of the substitute housing up to an amount equal to the monthly rent"
+      },
+      {
+        "label": "A repair the landlord owes",
+        "figure": "14 days",
+        "words": "Give written notice. If it isn't repaired within 14 days, or sooner in an emergency, you may have it done and take the cost off the rent: up to $500 or half a month's rent, whichever is more. Give your landlord the paid bill.",
+        "cite": "Cook County Code § 42-806(F)(1)",
+        "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2021-09/final_version_of_20-3562_landlord_tenant_ordinance%20(2).pdf",
+        "quote": "if the landlord does not remedy the condition within 14 days of receipt of the written notice or as promptly as conditions require in case of emergency, the tenant will correct the condition and withhold the cost of the repair from the tenant’s next rent payment"
+      },
+      {
+        "label": "Sudden damage makes the home unfit",
+        "words": "You may leave at once. To end the lease as well, write to your landlord within 14 days: no rent is owed from the day of the damage. It doesn't apply when you caused it.",
+        "cite": "Cook County Code § 42-806(E)",
+        "url": "https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/documents/2021-09/final_version_of_20-3562_landlord_tenant_ordinance%20(2).pdf",
+        "quote": "the tenant may immediately vacate the premises and notify the landlord in writing within 14 days thereafter of the tenant’s intention to terminate the rental agreement, in which case the rental agreement terminates as of the date of fire or casualty"
+      }
+    ]
+  },
+  {
+    "state": "IL",
+    "city": "Oak Park",
+    "page": "oak-park-il",
+    "applies": "Oak Park has its own rental law, so Cook County's doesn't apply here.",
+    "facts": [
+      {
+        "label": "No water, heat, power or plumbing",
+        "figure": "24 hours",
+        "words": "Give written notice. If it isn't back within 24 hours, you may stay somewhere else, owe no rent for those days and get the cost back, up to the amount of your monthly rent. This doesn't count when the utility company itself is the cause.",
+        "cite": "Oak Park Village Code § 12-6-6(D)",
+        "url": "https://codelibrary.amlegal.com/codes/oakparkil/latest/oakpark_il/0-0-0-20036",
+        "quote": "If the landlord fails to correct the condition within twenty-four (24) hours after being notified by the tenant, the tenant may: ... Procure substitute housing, in which case the tenant is excused from paying rent for the period of noncompliance. The tenant may recover the cost of reasonable value of the substitute housing up to an amount equal to the monthly rent and reasonable fees. ... if the condition was caused by the inability of a utility supplier"
       }
     ]
   },
@@ -81,6 +203,123 @@
     ]
   },
   {
+    "state": "CA",
+    "city": "San Francisco",
+    "page": "san-francisco-ca",
+    "applies": "This is for homes under San Francisco's rent stabilization law, when your landlord tells you to move out for the work.",
+    "facts": [
+      {
+        "label": "If you must move out for under 20 days",
+        "figure": "$446 a day",
+        "words": "Your landlord pays your household $446 for each day away, and what the move itself costs. The sum changes every March 1.",
+        "cite": "San Francisco Rent Board, current rates",
+        "url": "https://www.sf.gov/reports--current-rates-including-rent-increase-relocation-sec-deposit",
+        "quote": "Relocation payments for temporary displacement for less than 20 days ... 3/01/26 – 2/28/27 ... $446.00/day (plus actual moving expenses)"
+      },
+      {
+        "label": "What your landlord may offer instead",
+        "figure": "A similar home",
+        "words": "They may give you another home and pay for the move, in place of the daily money. It has to match yours in location, size, number of bedrooms and accessibility.",
+        "cite": "Cal. Civ. Code § 1947.9(a)(2)",
+        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.9",
+        "quote": "The landlord shall have the option to provide a comparable dwelling unit and pay any actual moving expenses, in lieu of the compensation ... The rental housing shall be comparable to the tenant household’s existing housing in location, size, number of bedrooms, accessibility"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "city": "Oakland",
+    "page": "oakland-ca",
+    "applies": "These are the City of Oakland's own rules.",
+    "facts": [
+      {
+        "label": "If the city orders you out",
+        "figure": "The landlord pays",
+        "words": "You may be owed money to move when the city orders the home emptied, or when code repairs can't be done with you living there. Ask your landlord for it in writing. If they refuse, apply to the city's relocation program. For an inspection, call 510-238-3381.",
+        "cite": "City of Oakland, Code Compliance Relocation Program",
+        "url": "https://www.oaklandca.gov/Community/Housing-Programs-Support/For-Landlords/Code-Compliance-Relocation-Program/CCRP-For-Tenants",
+        "quote": "You may be entitled to relocation benefits if you are required to move because: ... The property owner needs to complete substantial code-related repairs that cannot be performed while the unit is occupied. ... The City has issued a Notice to Vacate ... Provide request for relocation benefits to the property owner. ... The owner refuses to pay required relocation benefits.",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "city": "Berkeley",
+    "page": "berkeley-ca",
+    "applies": "These are the City of Berkeley's own rules.",
+    "facts": [
+      {
+        "label": "If a fire, repairs or the city force you out",
+        "figure": "$120 to $166 a day",
+        "words": "For up to 29 days your landlord pays $120 a day for one person, $135 for two, $166 for three and $15 for each person more. Send the landlord the city's payment form.",
+        "cite": "City of Berkeley, Request for Relocation Payment, 29 days or less",
+        "url": "https://berkeleyca.gov/sites/default/files/documents/Payment%20Form%20Short%20Term%20Relocation_09.25.2025.pdf",
+        "quote": "For Temporary Relocations That Are 29 Days or Less ... 1 $120 per day ... 2 $135 per day ... 3 $166 per day ... For each additional person, add $15 per day",
+        "ordered": true
+      },
+      {
+        "label": "Your rent while you are out",
+        "figure": "Stops at 30 days",
+        "words": "Up to 29 days you keep paying it. If you are out for 30 days or more, you pay only for the other home. If that costs more, your landlord pays the difference, plus $400 and moving costs. After a fire or a city order, the first money is due five days after you ask.",
+        "cite": "City of Berkeley, Tenant Relocation for Repairs",
+        "url": "https://berkeleyca.gov/doing-business/operating-berkeley/landlords/tenant-relocation-repairs",
+        "quote": "Tenants should continue to pay rent and use the per diem to offset the cost of temporary housing ... For relocations lasting 30 days or more, tenants should not pay their typical rent and instead pay only for temporary housing ... If the temporary housing costs more than tenants’ typical rent, landlords will pay a rent differential ... dislocation allowance: a fixed, one-time payment of $400 ... For fire or code enforcement, within five days of receiving the tenants' payment request form"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "city": "Alameda",
+    "page": "alameda-ca",
+    "applies": "These are the City of Alameda's own rules, not the county's.",
+    "facts": [
+      {
+        "label": "If an inspector finds the home unsafe",
+        "figure": "$258 a day",
+        "words": "When the city orders you out, or finds the home unsafe and you leave, your landlord pays $258 a day for a hotel, and $75 a day for each person's meals if there is no kitchen. It runs for 60 days while you keep paying rent, then becomes a rent difference.",
+        "cite": "City of Alameda, Temporary Relocation Payment Schedule",
+        "url": "https://www.alamedaca.gov/Departments/Rent-Program/Frequently-Asked-Questions/FAQ-Temporary-Relocation-Payment-Schedule",
+        "quote": "Temporary relocation assistance is owed when a tenant has temporarily vacated the rental unit: ... in compliance with a governmental agency’s order to vacate ... due to Health and Safety Conditions ... For the first 60 days from the date the tenant vacates the rental unit, the landlord shall make Temporary Relocation Payments ... paid at least on a weekly basis. A tenant continues to pay rent to the landlord while receiving Temporary Relocation Payments. ... Hotel or Motel ... $258 ... Per day per household ... $75 ... Per day per person",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "city": "Santa Monica",
+    "page": "santa-monica-ca",
+    "applies": "These are the City of Santa Monica's own rules.",
+    "facts": [
+      {
+        "label": "If you can't live there, or are ordered out",
+        "figure": "$405 a day",
+        "words": "Your landlord gives you $405 a day for a hotel, a hotel room for up to five days, or a similar home, for as long as you must stay away. With no kitchen there, each person also gets $43 a day for meals. You may move back. The sums change every July 1.",
+        "cite": "City of Santa Monica, Temporary Tenant Relocation Assistance, July 2026",
+        "url": "https://www.santamonica.gov/media/Document%20Library/Topic%20Explainers/Housing%20Protection/Temporary%20Tenant%20Relocation%20Assistance%20revised%20July%202026.pdf",
+        "quote": "When the unit is deemed uninhabitable ... When a government officer or agency requires a tenant to vacate ... As long as the tenant is required to stay out of the unit. ... 5 days or less: tenant may be temporarily placed in a safe and sanitary hotel/motel ... Effective July 1, 2026, the amounts are: ... Hotel or motel: $405 per day per household ... Meal expenses: $43 per day per person",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "city": "Hayward",
+    "page": "hayward-ca",
+    "applies": "These are the City of Hayward's own rules.",
+    "facts": [
+      {
+        "label": "If the city orders you out",
+        "figure": "Three months' market rent",
+        "words": "For 30 days or more, your landlord owes three times the federal market rent for a home your size, and a share of that for fewer days. A similar home can replace it if you agree. It isn't owed when a flood, fire or earthquake did the damage.",
+        "cite": "City of Hayward, Tenant Relocation Assistance Ordinance summary, January 2025",
+        "url": "https://hayward-ca.gov/sites/default/files/documents/25-0117-TRAO-Summary-ENG.pdf",
+        "quote": "helps tenants who must leave their unit because a governmental agency (e.g., Code Enforcement) issues an order to vacate for health and safety conditions ... landlords are not required to make provide relocation assistance ... The damage was caused by a natural disaster. Examples include a fire, flood, or earthquake. ... For displacement lasting 30 calendar days or more, the payment shall be three times (3x) the current FMR ... The tenant maintains the sole discretion in determining whether a unit is comparable.",
+        "ordered": true
+      }
+    ]
+  },
+  {
     "state": "AK",
     "city": "Anchorage",
     "page": "anchorage-ak",
@@ -93,6 +332,117 @@
         "cite": "Anchorage Mun. Code 15.05.060, as changed by AO 2025-93(S)",
         "url": "https://www.muni.org/Lists/AssemblyListDocuments/Attachments/1335504/AO%202025-093(S).pdf",
         "quote": "Within 7 calendar days of receiving a notice to vacate, the owner shall pay to the tenant relocation assistance in the amount of two times the tenant’s monthly rent ... If the owner fails to complete payment of relocation assistance within the period required under this section, the municipality may advance the cost of the relocation assistance to the displaced tenants",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "WA",
+    "city": "Seattle",
+    "page": "seattle-wa",
+    "applies": "This is the City of Seattle's own rule, beside the state's.",
+    "facts": [
+      {
+        "label": "If the city orders the home emptied",
+        "figure": "$6,588, or two months' rent",
+        "words": "Your landlord owes this when the city empties and closes your home for an emergency they could have prevented. With a low income you get $6,588, otherwise two months' rent. If you can stay while the repairs are made, nothing is owed.",
+        "cite": "Seattle Department of Construction and Inspections, Tenant Relocation (SMC 22.206.265)",
+        "url": "https://seattle.gov/construction-and-inspections/codes/common-code-questions/tenant-relocation",
+        "quote": "Your unit is vacated and closed due to an emergency condition that is within the control of the landlord. If you must move because your housing unit is ordered vacated and closed, the property owner must pay you relocation assistance. The amount to be paid to a low income tenant is $6,588; the amount paid to a tenant who is not low income is 2 months of rent. ... If a unit is cited for a code violation, but the violations are being corrected so that the tenant does not have to move, relocation assistance is not paid.",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "MN",
+    "city": "Minneapolis",
+    "page": "minneapolis-mn",
+    "applies": "This is the City of Minneapolis's own rule.",
+    "facts": [
+      {
+        "label": "If the home is no longer allowed to be rented",
+        "figure": "Three months' rent",
+        "words": "You may get this when you have to move out because the owner broke the housing code, or because the city took away or refused the building's rental license. Call 311 and ask for a rental housing liaison.",
+        "cite": "City of Minneapolis, Renter rights: Relocation",
+        "url": "https://www.minneapolismn.gov/resident-services/property-housing/housing/renting/renters/rights/",
+        "quote": "Relocation help is defined as three months' rent. ... Need to move out of your rental unit due to code violation by the owner or manager ... The rental license of your building is revoked or cancelled by the City ... Contact 311 to connect with a rental housing liaison",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "city": "Miami-Dade County",
+    "page": "miami-dade-county-fl",
+    "applies": "This county law covers every city in Miami-Dade, and the places outside them.",
+    "towns": [
+      "Miami",
+      "Hialeah",
+      "Miami Gardens",
+      "Homestead",
+      "Doral",
+      "Miami Beach",
+      "North Miami",
+      "Coral Gables",
+      "Cutler Bay",
+      "North Miami Beach",
+      "Aventura",
+      "Miami Lakes",
+      "Palmetto Bay",
+      "Hialeah Gardens",
+      "Sunny Isles Beach",
+      "Sweetwater",
+      "Pinecrest",
+      "Opa-locka",
+      "Key Biscayne",
+      "Miami Springs",
+      "South Miami",
+      "Florida City",
+      "Miami Shores"
+    ],
+    "facts": [
+      {
+        "label": "If a building official orders you out",
+        "figure": "Another home within 8 hours",
+        "words": "When the owner's neglect, or something they did, made the building dangerous, they must move you somewhere safe within eight hours of the order and pay the reasonable costs. It lasts until the home is safe again, or for at least three months.",
+        "cite": "Miami-Dade County Ordinance 22-47; County Code § 8-5(f)(2)",
+        "url": "https://www.miamidade.gov/govaction/legistarfiles/MinMatters/Y2022/221055min.pdf",
+        "quote": "is a result of the negligent or intentional act or failure to act by the owner, the owner shall, within eight hours from the time of the order to vacate, make, or cause to be made, all necessary arrangements to relocate the displaced residents into housing that is safe, sanitary, and secure until such time that the building, unit, or units are made safe for re-occupation, or for at least a three-month period, and further requires the owner to pay or cause to be paid all of the reasonable expenses involved in such relocation.",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "MD",
+    "city": "Montgomery County",
+    "page": "montgomery-county-md",
+    "applies": "This is Montgomery County's own law. Rockville, Gaithersburg and Takoma Park have their own offices and rules.",
+    "towns": [],
+    "facts": [
+      {
+        "label": "If the county condemns the home",
+        "figure": "Another home within 24 hours",
+        "words": "Out for under 30 days, your landlord finds you a similar home within 24 hours and pays for moving there and back. Out for longer, they pay three months' rent and return your deposit within 72 hours. It isn't owed when the county finds the cause was beyond their control.",
+        "cite": "Montgomery County Code § 29-35B",
+        "url": "https://codelibrary.amlegal.com/codes/montgomerycounty/latest/montgomeryco_md/0-0-0-137418",
+        "quote": "For a permanently displaced tenant, the landlord must, within 72 hours of the posting of the condemnation: ... return to the permanently displaced tenant the tenant’s security deposit ... 3 months’ of the tenant’s rent under the lease at the time of relocation. ... For a temporarily displaced tenant, the landlord must, within 24 hours of the posting of the condemnation: ... provide alternative, safe, legal, comparable housing ... condemned due to events that are beyond the control of the landlord",
+        "ordered": true
+      }
+    ]
+  },
+  {
+    "state": "MD",
+    "city": "Takoma Park",
+    "page": "takoma-park-md",
+    "applies": "This is the City of Takoma Park's own rule.",
+    "facts": [
+      {
+        "label": "If the home is condemned",
+        "figure": "Another home, or two months' rent",
+        "words": "Out for under 30 days, your landlord finds you other housing, stores your things and pays what that costs. Out for longer, you get two months' rent and your deposit back, within 7 days. If you have renters insurance, your landlord may ask you to use it first.",
+        "cite": "City of Takoma Park, Tenant Displacement fact sheet",
+        "url": "https://documents.takomaparkmd.gov/government/housing-and-community-development/rental-housing/Tenant_Displacement_Info.pdf",
+        "quote": "Landlords are required to determine and make a relocation payment within 7 days of the condemnation. ... Return tenant’s security deposit with accumulated interest ... Pay the tenant 2 months’ rent ... Find alternative housing for the tenant during the time of displacement ... Find storage for tenant’s belongings during the displacement period ... Pay for any of the tenant's housing-related costs ... Landlord may require tenant to use their renter’s insurance",
         "ordered": true
       }
     ]

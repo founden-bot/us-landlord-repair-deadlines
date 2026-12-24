@@ -65,12 +65,25 @@ The numbers do not all mean the same. In one state the repair is due by then, in
 | [Wisconsin](https://waterdamagerepair.now/renters/wisconsin) | a reasonable time | no number in the law | none found | not stated |
 | [Wyoming](https://waterdamagerepair.now/renters/wyoming) | a reasonable time | no number in the law | none found | yes |
 
-## Cities with a time of their own
+## What cities and counties add to the state's law
 
-- **Chicago**: a repair the landlord owes: 14 days; no water, heat, power or plumbing: 24 hours. [The city's rules](https://waterdamagerepair.now/renters/illinois#chicago-il)
-- **New York City**: after a city inspector writes a violation: 24 hours to 90 days; if the city orders you out: Shelter first, then a temporary home. [The city's rules](https://waterdamagerepair.now/renters/new-york#new-york-ny)
-- **Los Angeles**: if the city orders the home emptied: $11,000 to $27,400; if you must move out while pipes are replaced: The landlord pays. [The city's rules](https://waterdamagerepair.now/renters/california#los-angeles-ca)
-- **Anchorage**: if an inspector posts a notice to vacate: Two months' rent within 7 days. [The city's rules](https://waterdamagerepair.now/renters/alaska#anchorage-ak)
+- **Chicago**: a repair the landlord owes: 14 days; no water, heat, power or plumbing, or a danger to your health: 24 hours. [The local rules](https://waterdamagerepair.now/renters/illinois#chicago-il)
+- **Suburban Cook County**: no water, heat, power or plumbing: 24 hours; a repair the landlord owes: 14 days. [The local rules](https://waterdamagerepair.now/renters/illinois#suburban-cook-county-il)
+- **Oak Park**: no water, heat, power or plumbing: 24 hours. [The local rules](https://waterdamagerepair.now/renters/illinois#oak-park-il)
+- **New York City**: after a city inspector writes a violation: 24 hours to 90 days; if the city orders you out: Shelter first, then a temporary home. [The local rules](https://waterdamagerepair.now/renters/new-york#new-york-ny)
+- **Los Angeles**: if the city orders the home emptied: $11,000 to $27,400; if you must move out while pipes are replaced: The landlord pays. [The local rules](https://waterdamagerepair.now/renters/california#los-angeles-ca)
+- **San Francisco**: if you must move out for under 20 days: $446 a day; what your landlord may offer instead: A similar home. [The local rules](https://waterdamagerepair.now/renters/california#san-francisco-ca)
+- **Oakland**: if the city orders you out: The landlord pays. [The local rules](https://waterdamagerepair.now/renters/california#oakland-ca)
+- **Berkeley**: if a fire, repairs or the city force you out: $120 to $166 a day; your rent while you are out: Stops at 30 days. [The local rules](https://waterdamagerepair.now/renters/california#berkeley-ca)
+- **Alameda**: if an inspector finds the home unsafe: $258 a day. [The local rules](https://waterdamagerepair.now/renters/california#alameda-ca)
+- **Santa Monica**: if you can't live there, or are ordered out: $405 a day. [The local rules](https://waterdamagerepair.now/renters/california#santa-monica-ca)
+- **Hayward**: if the city orders you out: Three months' market rent. [The local rules](https://waterdamagerepair.now/renters/california#hayward-ca)
+- **Anchorage**: if an inspector posts a notice to vacate: Two months' rent within 7 days. [The local rules](https://waterdamagerepair.now/renters/alaska#anchorage-ak)
+- **Seattle**: if the city orders the home emptied: $6,588, or two months' rent. [The local rules](https://waterdamagerepair.now/renters/washington#seattle-wa)
+- **Minneapolis**: if the home is no longer allowed to be rented: Three months' rent. [The local rules](https://waterdamagerepair.now/renters/minnesota#minneapolis-mn)
+- **Miami-Dade County**: if a building official orders you out: Another home within 8 hours. [The local rules](https://waterdamagerepair.now/renters/florida#miami-dade-county-fl)
+- **Montgomery County**: if the county condemns the home: Another home within 24 hours. [The local rules](https://waterdamagerepair.now/renters/maryland#montgomery-county-md)
+- **Takoma Park**: if the home is condemned: Another home, or two months' rent. [The local rules](https://waterdamagerepair.now/renters/maryland#takoma-park-md)
 
 ## Who inspects rented homes in a city
 
@@ -178,7 +191,7 @@ When a landlord does nothing, a city inspector can order the repair. The office 
 
 ## When water ruined a renter's things
 
-In 38 of 51 states we found a law, or a ruling of the state's courts, that lets a renter recover money when the landlord doesn't keep up the home, and in 43 a law that limits what a lease can take away. An empty cell means we found none, not that the landlord owes nothing. A message that asks for the money: [waterdamagerepair.now/renters/ruined-belongings](https://waterdamagerepair.now/renters/ruined-belongings)
+In 41 of 51 states we found a law, or a ruling of the state's courts, that lets a renter recover money when the landlord doesn't keep up the home, and in 43 a law that limits what a lease can take away. An empty cell means we found none, not that the landlord owes nothing. A message that asks for the money: [waterdamagerepair.now/renters/ruined-belongings](https://waterdamagerepair.now/renters/ruined-belongings)
 
 | State | Money for a repair left undone | From | Limits on the lease | Small claims limit |
 | --- | --- | --- | --- | --- |
@@ -190,7 +203,7 @@ In 38 of 51 states we found a law, or a ruling of the state's courts, that lets 
 | Colorado | You can claim | C.R.S. 38-12-507(1)(d) | C.R.S. 38-12-503(5) | $7,500 |
 | Connecticut | You can claim | Conn. Gen. Stat. 47a-14h(e) | Conn. Gen. Stat. 47a-4(a)(1), (3) | $5,000 |
 | Delaware | You can claim | 25 Del. C. 5117(a) | 25 Del. C. 5301(a)(1), (3) | $25,000 |
-| District of Columbia |  |  |  | $10,000 |
+| District of Columbia | In some cases | D.C. Superior Court, answers for tenants (copy of April 2025) |  | $10,000 |
 | Florida | You can claim | Fla. Stat. 83.55 | Fla. Stat. 83.47(1)(a)-(b) | $8,000 |
 | Georgia | You can claim | O.C.G.A. 44-7-14 | O.C.G.A. 44-7-2(b) | $15,000 |
 | Hawaii | You can claim | HRS 521-63(b) | HRS 521-33 | $5,000 |
@@ -204,14 +217,14 @@ In 38 of 51 states we found a law, or a ruling of the state's courts, that lets 
 | Maine | Not under the repair law | 14 M.R.S. § 6021(4) | 14 M.R.S. § 6021(5) | $10,000 |
 | Maryland | You can claim | Md. Code, Real Property § 8-212(g), (i) | Md. Code, Real Property § 8-105 | $5,000 |
 | Massachusetts | You can claim | G.L. c. 186 § 14; Darmetko v. Boston Housing Authority, 378 Mass. 758 (1979) | G.L. c. 186 s. 15 | $7,000 |
-| Michigan |  |  | MCL 554.633(1)(e) | $7,000 |
+| Michigan | You can claim | City of Ann Arbor, Rights and Duties of Tenants (2026), XV | MCL 554.633(1)(e) | $7,000 |
 | Minnesota | Not under the repair law | Rush v. Westwood Village Partnership, 887 N.W.2d 701 (Minn. App. 2016) | Minn. Stat. § 504B.161(1)(b) | $20,000 |
-| Mississippi |  |  | Miss. Code § 89-8-5 | $3,500 |
+| Mississippi | In some cases | Biloxi Realty Corp. v. Bittar, 86 So. 2d 14 (Miss. 1956) | Miss. Code § 89-8-5 | $3,500 |
 | Missouri | You can claim | Grady v. Randall, 755 S.W.2d 655 (Mo. App. 1988) |  | $5,000 |
 | Montana | You can claim | MCA 70-24-406(2) | MCA 70-24-202(1), (3) | $7,000 |
 | Nebraska | You can claim | Neb. Rev. Stat. § 76-1425(2) | Neb. Rev. Stat. § 76-1415(1)(a), (2) | $7,500 |
 | Nevada | You can claim | NRS 118A.355 | NRS 118A.220(1)(a) | $10,000 |
-| New Hampshire |  |  |  | $10,000 |
+| New Hampshire | In some cases | Kline v. Burns, 111 N.H. 87 (1971) |  | $10,000 |
 | New Jersey | You can claim | Bransley v. Goodman, 40 N.J. Super. 472 (App. Div. 1956) | Cardona v. Eden Realty Co., 118 N.J. Super. 381 (App. Div. 1972) | $5,000 |
 | New Mexico | You can claim | NMSA 1978 47-8-27.1(A), (C) | NMSA 1978 47-8-16 | $10,000 |
 | New York | You can claim | New York Real Property Law 235-b(1), (3) | New York Real Property Law 235-b(2) | $3,000 to $10,000 |
@@ -223,16 +236,111 @@ In 38 of 51 states we found a law, or a ruling of the state's courts, that lets 
 | Pennsylvania | You can claim | Adler v. Sklaroff, 154 Pa. Super. 444 (1943) |  | $12,000 |
 | Rhode Island | You can claim | R.I. Gen. Laws 34-18-28(a), (b) | R.I. Gen. Laws 34-18-17(a)(1) | $5,000 |
 | South Carolina | You can claim | S.C. Code 27-40-610(b) | S.C. Code 27-40-330(a), (b) | $7,500 |
-| South Dakota |  |  | SDCL 43-32-8 | $12,000 |
+| South Dakota | You can claim | Simmons v. Pagones, 282 N.W. 257 (S.D. 1938) | Simmons v. Pagones, 282 N.W. 257 (S.D. 1938) | $12,000 |
 | Tennessee | You can claim | TCA 66-28-501(a) | TCA 66-28-203(a)(2), (b) | $25,000 |
 | Texas | You can claim | Texas Property Code 92.056(b), 92.0563(a)(4) | Texas Property Code 92.006(c) | $20,000 |
 | Utah | You can claim | Utah Code 57-22-6(5)(c) |  | $20,000 |
 | Vermont | You can claim | 9 V.S.A. 4458(a) | 9 V.S.A. 4457(b) | $10,000 |
 | Virginia | You can claim | Va. Code 55.1-1234 | Va. Code 55.1-1208(A)(1) | $5,000 |
-| Washington |  |  | RCW 59.18.230(1)(a) | $10,000 |
-| West Virginia |  |  | Teller v. McCoy, 162 W. Va. 367 (1978) | $10,000 |
-| Wisconsin |  |  | Wis. Stat. 704.44(6) | $5,000 |
+| Washington | In some cases | Northwest Justice Project, Tenants: If you need repairs | RCW 59.18.230(1)(a) | $10,000 |
+| West Virginia | You can claim | Legal Aid of West Virginia, A Tenant's Guide to Safe Housing | Teller v. McCoy, 162 W. Va. 367 (1978) | $10,000 |
+| Wisconsin | In some cases | Wisconsin DATCP, Landlord and Tenant Guide, on ATCP 134.07 and Wis. Stat. 100.20(5) | Wis. Stat. 704.44(6) | $5,000 |
 | Wyoming | You can claim | Wyo. Stat. 1-21-1206(c) |  | $6,000 |
+
+## Does the rent stop while the home can't be lived in?
+
+We found an answer in 51 of 51 states and DC. A state's page has it in full, with the law's own words.
+
+| State | Rent owed | Where it says so |
+| --- | --- | --- |
+| Alabama | less, for the part you can't use | Ala. Code § 35-9A-406(a)(2) |
+| Alaska | less, for the part you can't use | AS 34.03.200(a)(2) |
+| Arizona | less, for the part you can't use | A.R.S. § 33-1366(A)(2) |
+| Arkansas | in full | Ark. Code § 18-17-502(d)(3)(B) |
+| California | a court can lower it | Cal. Code Civ. Proc. § 1174.2(a) |
+| Colorado | a court can lower it | C.R.S. § 38-12-507(1)(d.5) |
+| Connecticut | none while you are out | Conn. Gen. Stat. § 47a-14(a) |
+| Delaware | less, for the part you can't use | Del. Code tit. 25, § 5309(a)(2) |
+| District of Columbia | a court can lower it | Javins v. First National Realty Corp., 428 F.2d 1071 (D.C. Cir. 1970) |
+| Florida | none while you are out | Fla. Stat. § 83.56(1)(a) |
+| Georgia | in full | O.C.G.A. § 44-7-15 |
+| Hawaii | less, for the part you can't use | Haw. Rev. Stat. § 521-65(2) |
+| Idaho | in full | Idaho Attorney General, Landlord and Tenant Manual (2026) |
+| Illinois | a court can lower it | Glasoe v. Trinkle, 107 Ill. 2d 1 (1985) |
+| Indiana | in full | Indiana Legal Services, Indiana Renters’ Rights and Responsibilities (2024) |
+| Iowa | less, for the part you can't use | Iowa Code § 562A.25(1)(b) |
+| Kansas | less, for the part you can't use | K.S.A. § 58-2562(a)(2) |
+| Kentucky | a court can lower it | KRS 383.640(1)(b) |
+| Louisiana | less, for the part you can't use | La. Civ. Code art. 2693 |
+| Maine | a court can lower it | 14 M.R.S. § 6021(4)(B) |
+| Maryland | a court can lower it | Md. Code, Real Property § 8-211(m)(3) |
+| Massachusetts | a court can lower it | MassLegalHelp, Getting Repairs Made (2025) |
+| Michigan | a court can lower it | MCL 600.5741 |
+| Minnesota | a court can lower it | Minn. Stat. § 504B.385, subd. 9 |
+| Mississippi | in full | Mississippi State Department of Health, on the Residential Landlord and Tenant Act |
+| Missouri | a court can lower it | King v. Moorehead, 495 S.W.2d 65 (Mo. App. 1973) |
+| Montana | less, for the part you can't use | MCA § 70-24-409(1)(b) |
+| Nebraska | less, for the part you can't use | Neb. Rev. Stat. § 76-1429(1)(b) |
+| Nevada | less, for the part you can't use | NRS 118A.400(1)(b) |
+| New Hampshire | a court can lower it | Kline v. Burns, 111 N.H. 87 (1971) |
+| New Jersey | a court can lower it | Truth in Renting, on Berzito v. Gambino, 63 N.J. 460 (1973) |
+| New Mexico | none while you are out | NMSA § 47-8-27.2(A) |
+| New York | a court can lower it | Richardson v. Akelius Real Estate Management LLC, N.Y.C. Civil Court (2021) |
+| North Carolina | a court can lower it | UNC School of Government (2023), on Miller v. C.W. Myers Trading Post, 85 N.C. App. 362 (1987) |
+| North Dakota | none if you leave for good | N.D.C.C. § 47-16-13(3) |
+| Ohio | a court can lower it | Ohio Rev. Code § 5321.07(B)(2) |
+| Oklahoma | less, for the part you can't use | Okla. Stat. tit. 41, § 122(A)(2) |
+| Oregon | a court can lower it | Or. Rev. Stat. § 90.365(1)(b) |
+| Pennsylvania | a court can lower it | Pugh v. Holmes, 486 Pa. 272 (1979) |
+| Rhode Island | less, for the part you can't use | R.I. Gen. Laws § 34-18-33(a)(2) |
+| South Carolina | less, for the part you can't use | S.C. Code § 27-40-650(a)(2) |
+| South Dakota | none if you leave for good | S.D. Codified Laws § 43-32-9 |
+| Tennessee | a court can lower it | Tenn. Code § 66-28-502(a)(1)(B) |
+| Texas | a court can lower it | Tex. Prop. Code § 92.0563(a)(2) |
+| Utah | none if you leave for good | Utah Code § 57-22-6(4)(a)(i) |
+| Vermont | none while you are out | Vermont Law Help, Rights of Renters After a Disaster |
+| Virginia | a court can lower it | Va. Code § 55.1-1244 |
+| Washington | a court can lower it | RCW 59.18.115(5)(d) |
+| West Virginia | a court can lower it | Teller v. McCoy, 162 W. Va. 367 (1978) |
+| Wisconsin | none while you are out | Wis. Stat. § 704.07(4) |
+| Wyoming | a court can lower it | Wyo. Stat. § 1-21-1206(c) |
+
+## Who pays for another place to sleep?
+
+We found an answer in 30 of 51 states and DC, from a statute, a court ruling or a guide of the state or its legal aid. An empty cell means we found none.
+
+| State | Answer | Where it says so |
+| --- | --- | --- |
+| [Alaska](https://waterdamagerepair.now/renters/alaska) | the law gives it | AS 34.03.180(a)(3) |
+| [Arizona](https://waterdamagerepair.now/renters/arizona) | the law gives it | A.R.S. § 33-1364(A)(3) |
+| [California](https://waterdamagerepair.now/renters/california) | a court can order it | Cal. Civ. Code § 1942.4(b)(1), in the Department of Real Estate's Landlord Tenant Guide (2026) |
+| [Colorado](https://waterdamagerepair.now/renters/colorado) | the law gives it | C.R.S. § 38-12-503(4) |
+| [Connecticut](https://waterdamagerepair.now/renters/connecticut) | the law gives it | Conn. Gen. Stat. § 47a-13(b) |
+| [Delaware](https://waterdamagerepair.now/renters/delaware) | the law gives it | Del. Code tit. 25, § 5308(b)(2) |
+| [District of Columbia](https://waterdamagerepair.now/renters/district-of-columbia) | a court can order it | George Washington University v. Weintraub, 458 A.2d 43 (D.C. 1983) |
+| [Indiana](https://waterdamagerepair.now/renters/indiana) | a court can order it | Ind. Code § 32-31-8-6(d); Vicandy Properties v. Yarbouh, No. 25A-SC-1489 (Ind. Ct. App. Mar. 6, 2026) |
+| [Kentucky](https://waterdamagerepair.now/renters/kentucky) | the law gives it | KRS 383.640(1)(c) |
+| [Maine](https://waterdamagerepair.now/renters/maine) | the law gives it | 14 M.R.S. § 6021(4)(C) |
+| [Maryland](https://waterdamagerepair.now/renters/maryland) | a court can order it | Md. Code, Real Property § 8-212(g), (i)(3) |
+| [Massachusetts](https://waterdamagerepair.now/renters/massachusetts) | a court can order it | MassLegalHelp, Getting Repairs Made (2025), on Winspeare v. Woods, Western Housing Court (2023) |
+| [Minnesota](https://waterdamagerepair.now/renters/minnesota) | a court can order it | Minn. Stat. § 504B.425(g); Murphy v. Aeon, No. A24-1159 (Minn. Ct. App. 2025) |
+| [Missouri](https://waterdamagerepair.now/renters/missouri) | a court can order it | Kohner Properties v. Johnson, 553 S.W.3d 280 (Mo. 2018) |
+| [Montana](https://waterdamagerepair.now/renters/montana) | the law gives it | MCA § 70-24-408 |
+| [Nebraska](https://waterdamagerepair.now/renters/nebraska) | the law gives it | Neb. Rev. Stat. § 76-1427(1)(c) |
+| [Nevada](https://waterdamagerepair.now/renters/nevada) | the law gives it | NRS 118A.380(1)(d) |
+| [New Jersey](https://waterdamagerepair.now/renters/new-jersey) | the law gives it | Truth in Renting, Remedies |
+| [New Mexico](https://waterdamagerepair.now/renters/new-mexico) | the law gives it | NMSA 47-8-27.2(A)(2) |
+| [New York](https://waterdamagerepair.now/renters/new-york) | a court can order it | N.Y. Real Prop. Law § 235-b; Richardson v. Akelius Real Estate Management LLC, SCNY 167-2020 (N.Y.C. Civ. Ct. 2021) |
+| [Ohio](https://waterdamagerepair.now/renters/ohio) | a court can order it | McNelly v. Conde, 2021-Ohio-146 (2d Dist.) |
+| [Oklahoma](https://waterdamagerepair.now/renters/oklahoma) | the law gives it | Okla. Stat. tit. 41, § 121 |
+| [Oregon](https://waterdamagerepair.now/renters/oregon) | the law gives it | Or. Rev. Stat. § 90.365 |
+| [Pennsylvania](https://waterdamagerepair.now/renters/pennsylvania) | a court can order it | 73 P.S. § 201-9.2(a); Deaktor v. Sutton, No. 1548 WDA 2019 (Pa. Super. 2020, non-precedential) |
+| [Rhode Island](https://waterdamagerepair.now/renters/rhode-island) | the law gives it | R.I. Gen. Laws § 34-18-31 |
+| [Tennessee](https://waterdamagerepair.now/renters/tennessee) | the law gives it | Tenn. Code § 66-28-502 |
+| [Texas](https://waterdamagerepair.now/renters/texas) | a court can order it | Tex. Prop. Code § 92.0563; Bharadwaja v. Hays, No. 08-24-00075-CV (Tex. App. 2025) |
+| [Vermont](https://waterdamagerepair.now/renters/vermont) | the law gives it | Vermont Law Help, Repair Problems and Tenant’s Right to Repairs |
+| [Virginia](https://waterdamagerepair.now/renters/virginia) | the law gives it | Va. Code § 55.1-1239 |
+| [Washington](https://waterdamagerepair.now/renters/washington) | don't count on it | Washington LawHelp, The place I'm living in has been condemned |
 
 ## When an inspector orders the renter out
 
@@ -259,8 +367,10 @@ In 7 states we found a law that gives the renter money or another home then, fro
 | --- | --- |
 | `repair_time`, `repair_unit`, `repair_kind`, `repair_counted_from` | The time for an ordinary leak, what it means (must, start, presumed, then, reasonable) and what starts the clock. Empty where the law sets no number |
 | `urgent_time`, `urgent_unit`, `urgent_what` | The shorter time and what it covers |
-| `duty`, `repair`, `urgent`, `notice`, `deduct`, `withhold`, `lodging`, `ordered`, `unlivable`, `retaliation` | What the law says, in one plain sentence to the renter. Each has its citation in `*_law`, its address in `*_law_url` and the law's words in `*_law_words`. Empty where we found no law we could stand behind |
+| `duty`, `repair`, `urgent`, `notice`, `deduct`, `withhold`, `lodging`, `rent`, `ordered`, `unlivable`, `retaliation` | What the law says, in one plain sentence to the renter. Each has its citation in `*_law`, its address in `*_law_url` and the law's words in `*_law_words`. Empty where we found no law we could stand behind |
 | `written_notice`, `deduct_limit` | Whether the notice must be in writing, and the limit on a repair taken off the rent |
+| `rent_owed_when_unlivable` | Whether the rent stops, goes down, can be lowered by a court or stays due in full while the home can't be lived in; `rent` says when |
+| `lodging_basis` | Whether a law gives the renter another place to stay (or no rent while they find one), a court can order it, or a court or legal aid says not to count on it; `lodging` says when |
 | `ordered_out_gets` | What a renter gets when an inspector orders everyone out; `ordered` says when |
 | `damages_answer`, `damages`, `damages_basis`, `lease_waiver` | Whether and when a renter can recover money for a repair left undone, whether that rests on a statute, a court ruling or a guide, and what a lease can't take away |
 | `small_claims_limit`, `small_claims_lowest`, `small_claims_court` | The most a person can ask for in small claims court over damaged belongings, in dollars, and the lowest limit where it differs by court |
